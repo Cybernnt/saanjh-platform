@@ -2,6 +2,10 @@
 
 SAANJH is a multi-surface dating product workspace with a member experience, admin dashboard, marketing site, NestJS API, and Cloudflare AI worker.
 
+Live member app: `https://saanjh-member-web.netlify.app`
+Live API health: `https://saanjh-member-web.netlify.app/api/v1/health`
+GitHub repo: `https://github.com/Cybernnt/saanjh-platform`
+
 ## Apps
 
 - `apps/member`: Vite + React member app plus Capacitor Android shell

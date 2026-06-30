@@ -12,6 +12,10 @@ Verified production API health:
 
 - `https://saanjh-member-web.netlify.app/api/v1/health`
 
+Current GitHub repo:
+
+- `https://github.com/Cybernnt/saanjh-platform`
+
 Current Netlify site:
 
 - Site name: `saanjh-member-web`
@@ -203,12 +207,13 @@ Purpose:
 
 Current repo state:
 
-- This workspace was not originally initialized as a git repo.
-- Git will need to be initialized locally and pushed to a GitHub remote.
+- Repo URL: `https://github.com/Cybernnt/saanjh-platform`
+- Default branch: `main`
+- Latest deployment-prep commit already pushed: `83b18b7`
 
 What Prakash needs:
 
-- Access to the GitHub repo once created
+- Access to `Cybernnt/saanjh-platform`
 - Permission to manage deployment branches if Netlify is connected to Git
 
 ### Twilio / SMS provider
@@ -297,19 +302,18 @@ Pick one of these before calling the product fully production-hosted:
 
 Before handing the project to another operator:
 
-1. Create the GitHub repo and push this workspace.
-2. Invite Prakash to GitHub.
-3. Invite Prakash to Supabase.
-4. Invite Prakash to Netlify.
-5. Invite Prakash to Cloudflare.
-6. Verify SMS provider ownership and billing.
-7. Rotate any secrets that were stored only on this machine.
-8. Recreate `.env.local` files securely on Prakash's machine.
+1. Invite Prakash to GitHub.
+2. Invite Prakash to Supabase.
+3. Invite Prakash to Netlify.
+4. Invite Prakash to Cloudflare.
+5. Verify SMS provider ownership and billing.
+6. Rotate any secrets that were stored only on this machine.
+7. Recreate `.env.local` files securely on Prakash's machine.
 
 ## 11. Highest-priority next tasks
 
-1. Finish durable API hosting so the app no longer depends on a local machine or Cloudflare tunnel.
-2. Connect Netlify to GitHub for repeatable deploys.
-3. Add CI for build validation.
-4. Rotate secrets before broader team access.
-5. Re-test Google OAuth redirect URLs in both web and Android builds after deployment changes.
+1. Connect the live Netlify site to `Cybernnt/saanjh-platform` for repeatable Git-based deploys.
+2. Add CI for build validation.
+3. Rotate secrets before broader team access.
+4. Re-test Google OAuth redirect URLs in both web and Android builds after deployment changes.
+5. Deploy `apps/admin` and `apps/marketing` as separate always-on surfaces if those flows are needed next.
