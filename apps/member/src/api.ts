@@ -18,18 +18,29 @@ import type {
 } from "./types";
 
 const WEB_API_BASE_URL = "http://127.0.0.1:4000/api/v1";
-const ANDROID_EMULATOR_API_BASE_URL = "http://10.0.2.2:4000/api/v1";
+const LIVE_API_BASE_URL = "https://saanjh-member-web.netlify.app/api/v1";
+
+function isLocalWebHostname(hostname: string) {
+  return hostname === "127.0.0.1" || hostname === "localhost";
+}
 
 function resolveApiBaseUrl() {
-  if (import.meta.env.VITE_API_BASE_URL) {
-    return import.meta.env.VITE_API_BASE_URL;
-  }
+  const webApiBaseUrl = import.meta.env.VITE_API_BASE_URL?.trim();
+  const androidApiBaseUrl = import.meta.env.VITE_ANDROID_API_BASE_URL?.trim();
 
   if (Capacitor.getPlatform() === "android") {
-    return import.meta.env.VITE_ANDROID_API_BASE_URL ?? ANDROID_EMULATOR_API_BASE_URL;
+    return androidApiBaseUrl || LIVE_API_BASE_URL;
   }
 
-  return WEB_API_BASE_URL;
+  if (typeof window !== "undefined" && isLocalWebHostname(window.location.hostname)) {
+    return WEB_API_BASE_URL;
+  }
+
+  if (typeof window !== "undefined" && window.location.hostname.endsWith("netlify.app")) {
+    return `${window.location.origin}/api/v1`;
+  }
+
+  return webApiBaseUrl || LIVE_API_BASE_URL;
 }
 
 const API_BASE_URL = resolveApiBaseUrl();
