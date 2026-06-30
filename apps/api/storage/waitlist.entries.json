@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "waitlistId": "WL-102385",
+      "fullName": "Aarav Malhotra",
+      "phoneNumber": "+91 98765 43021",
+      "email": "aarav@example.com",
+      "city": "Bengaluru",
+      "intent": "Life partner",
+      "createdAt": "2026-06-27T12:45:00.000Z"
+    },
+    {
+      "waitlistId": "WL-102386",
+      "fullName": "Naina Rao",
+      "phoneNumber": "+91 98765 43022",
+      "email": "naina@example.com",
+      "city": "Mumbai",
+      "intent": "Serious relationship",
+      "createdAt": "2026-06-27T16:20:00.000Z"
+    },
+    {
+      "waitlistId": "WL-102387",
+      "fullName": "Rohan Iyer",
+      "phoneNumber": "+91 98765 43023",
+      "email": "rohan@example.com",
+      "city": "Delhi",
+      "intent": "Marriage-minded dating",
+      "createdAt": "2026-06-28T08:05:00.000Z"
+    }
+  ]
+}

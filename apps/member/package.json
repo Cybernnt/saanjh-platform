@@ -1,0 +1,36 @@
+{
+  "name": "member",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "android:copy": "cap copy android",
+    "android:open": "cap open android",
+    "android:sync": "cap sync android",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor/app": "8.1.0",
+    "@capacitor/android": "8.4.1",
+    "@capacitor/browser": "8.0.3",
+    "@capacitor/core": "8.4.1",
+    "@saanjh/tokens": "workspace:*",
+    "@supabase/supabase-js": "2.108.2",
+    "lucide-react": "^0.554.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.4.1",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "oxlint": "^1.69.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.0"
+  }
+}

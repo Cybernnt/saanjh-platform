@@ -1,0 +1,15 @@
+[build]
+  command = "pnpm --filter api build && pnpm --filter api bundle:netlify && pnpm --filter member build"
+  publish = "apps/member/dist"
+  functions = "apps/api/netlify/functions-dist"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

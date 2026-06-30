@@ -1,0 +1,31 @@
+@import "@saanjh/tokens/styles.css";
+
+:root {
+  font-family: var(--saanjh-font-sans);
+  color: var(--saanjh-charcoal);
+  background:
+    radial-gradient(circle at top left, rgba(201, 152, 62, 0.18), transparent 26%),
+    radial-gradient(circle at top right, rgba(24, 76, 74, 0.12), transparent 24%),
+    linear-gradient(180deg, #fffef9 0%, var(--saanjh-ivory) 36%, #f3ede2 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}

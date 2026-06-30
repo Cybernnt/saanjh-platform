@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --saanjh-ivory: #f7f1e8;
+  --saanjh-sandstone: #e8d7bc;
+  --saanjh-card: #fffdf8;
+  --saanjh-white: #ffffff;
+  --saanjh-teal: #184c4a;
+  --saanjh-forest: #2e6158;
+  --saanjh-saffron: #c9983e;
+  --saanjh-charcoal: #24313a;
+  --saanjh-muted: #58656a;
+  --saanjh-border: rgba(36, 49, 58, 0.12);
+  --saanjh-border-strong: rgba(36, 49, 58, 0.18);
+  --saanjh-success-bg: #eef5f3;
+  --saanjh-success-text: #296658;
+  --saanjh-warning-bg: #fff5e7;
+  --saanjh-warning-text: #99631d;
+  --saanjh-danger-bg: #fdeded;
+  --saanjh-danger-text: #b14949;
+  --saanjh-shadow-soft: 0 24px 60px rgba(42, 38, 25, 0.08);
+  --saanjh-shadow-card: 0 16px 40px rgba(42, 38, 25, 0.1);
+  --saanjh-radius-xl: 28px;
+  --saanjh-radius-lg: 22px;
+  --saanjh-radius-md: 16px;
+  --saanjh-radius-sm: 14px;
+  --saanjh-radius-pill: 999px;
+  --saanjh-font-display: "Cormorant Garamond", Georgia, serif;
+  --saanjh-font-sans: "Manrope", "Segoe UI", sans-serif;
+}

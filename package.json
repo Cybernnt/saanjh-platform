@@ -1,0 +1,14 @@
+{
+  "name": "saanjh",
+  "private": true,
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev:api": "corepack pnpm --filter api start:dev",
+    "dev:ai-worker": "corepack pnpm --filter saanjh-ai-worker dev",
+    "dev:marketing": "corepack pnpm --filter marketing dev",
+    "dev:member": "corepack pnpm --filter member dev",
+    "dev:admin": "corepack pnpm --filter admin dev",
+    "build": "corepack pnpm -r --if-present build",
+    "lint": "corepack pnpm -r --if-present lint"
+  }
+}
